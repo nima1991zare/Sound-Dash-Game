@@ -119,7 +119,7 @@ func _populate_recent() -> void:
 
 
 func _on_browse() -> void:
-	# Android: prompt for the storage/audio permissions declared in the
+	# Android: request the storage/audio permissions declared in the
 	# export preset. A no-op on desktop.
 	if OS.get_name() == "Android":
 		OS.request_permissions()
