@@ -7,7 +7,7 @@ authors:
     given-names: Nima
     email: nima1991zare@gmail.com
     website: "https://nimabuild.podu.dev/"
-repository-code: "https://github.com/nimabuild/Sound-Dash-Game"
+repository-code: "https://github.com/nima1991zare/Sound-Dash-Game"
 url: "https://nimabuild.podu.dev/"
 abstract: "3D music-driven auto-runner for Godot 4.4+ - pick any MP3/OGG/WAV and the game analyzes it offline to build a deterministic three-lane level from beats, energy and frequency bands - by Nima Zare"
 keywords:
