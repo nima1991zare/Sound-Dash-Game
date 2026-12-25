@@ -160,3 +160,14 @@ Swap any of them for imported models/AnimationPlayers without touching gameplay.
 - BPM estimation is histogram-based; complex tempo-shifting tracks fall back
   to onset-driven (not grid-driven) placement, which still plays well.
 - Android scoped storage may require a SAF plugin for non-Music folders.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
